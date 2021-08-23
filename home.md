@@ -16,13 +16,13 @@ Dentro de la carpeta _Providers_ es donde se configuran los proveedor que querem
 
 En la primera:
 
-![proveedor](https://github.com/irodrigob/ABAP_Notificaciones_Push/tree/main/docs/conf_providers.png)
+![proveedor](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/main/docs/conf_providers.png)
 
 Se configura el proveedor y clase que lo gestiona.
 
 En la segunda:
 
-![Configuración proveedor](https://github.com/irodrigob/ABAP_Notificaciones_Push/tree/main/docs/conf_providers_conf.png)
+![Configuración proveedor](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/main/docs/conf_providers_conf.png)
 
 Se configura aspectos técnicos de la conexión.
 
@@ -32,17 +32,17 @@ Los campos _Param key_ y _Param value_ se pueden usar para el proveedor Pushwoos
 
 Dentro de las carpeta de _Customizing_ tenemos las transacciones que nos permiten relacionar el proveedor con la aplicación:
 
-![Transacciones relacionar proveedor<->aplicación](https://github.com/irodrigob/ABAP_Notificaciones_Push/tree/main/docs/menu_relacion_proveedor_appl.png)
+![Transacciones relacionar proveedor<->aplicación](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/main/docs/menu_relacion_proveedor_appl.png)
 
 En la primera:
 
-![Configuración aplicación](https://github.com/irodrigob/ABAP_Notificaciones_Push/tree/main/docs/conf_aplicacion.png)
+![Configuración aplicación](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/main/docs/conf_aplicacion.png)
 
 Se indica la aplicación.
 
 En la segunda:
 
-![Aplicacion con proveedor](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/master/docs/conf_aplicacion_proveedor.png)
+![Aplicacion con proveedor](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/main/docs/conf_aplicacion_proveedor.png)
 
 Es donde se relaciona el proveedor con la aplicación, además de configuración adicional. En este caso se le indica el identificador de la aplicación dentro del mobile services.
 
@@ -50,7 +50,7 @@ Es donde se relaciona el proveedor con la aplicación, además de configuración
 
 El diagrama de clases es el siguiente:
 
-![Diagrama de clases](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/master/docs/notificaciones push.png)
+![Diagrama de clases](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/main/docs/notificaciones push.png)
 
 La clases principales son:
 
