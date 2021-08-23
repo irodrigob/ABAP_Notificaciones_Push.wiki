@@ -55,8 +55,8 @@ El diagrama de clases es el siguiente:
 La clases principales son:
 
 * ZCL_PUSH_MAIN: Es la clase que se tiene que llamar para el envio de la notificación push. Sus métodos principales son:
-*  SEND_PUSH encargado de realizar la notificación push. Los parámetros son:
-  * IT_USERS: Usuarios a los que se le envia la notificación.
+    *  SEND_PUSH encargado de realizar la notificación push. Los parámetros son:
+       * IT_USERS: Usuarios a los que se le envia la notificación.
    * IT_NOTIFICATION: Notificaciones que se le quiere enviar. Los campos principales son:
     * MESSAGE: Mensaje 
     * BADGE: Valor numerico que le aparece en el icono de aplicación. Que puede ser el numero de documentos pendientes de aprobar, o lo que sea.
