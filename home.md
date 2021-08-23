@@ -8,7 +8,7 @@ El proveedor configurado, en la versión inicial del componente, es el mobile se
 
 Se ha creado el menú ámbito _ZCA_PUSH_ el cual tendremos las distintas opciones de configuración de la aplicación:
 
-![Menu ambito](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/master/docs/menu_ambito.png)
+![Menu ambito](https://github.com/irodrigob/ABAP_Notificaciones_Push/tree/main/docs/menu_ambito.png)
 
 ## Proveedor
 
@@ -16,13 +16,13 @@ Dentro de la carpeta _Providers_ es donde se configuran los proveedor que querem
 
 En la primera:
 
-![proveedor](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/master/docs/conf_providers.png)
+![proveedor](https://github.com/irodrigob/ABAP_Notificaciones_Push/tree/main/docs/conf_providers.png)
 
 Se configura el proveedor y clase que lo gestiona.
 
 En la segunda:
 
-![Configuración proveedor](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/master/docs/conf_providers_conf.png)
+![Configuración proveedor](https://github.com/irodrigob/ABAP_Notificaciones_Push/tree/main/docs/conf_providers_conf.png)
 
 Se configura aspectos técnicos de la conexión.
 
@@ -32,11 +32,11 @@ Los campos _Param key_ y _Param value_ se pueden usar para el proveedor Pushwoos
 
 Dentro de las carpeta de _Customizing_ tenemos las transacciones que nos permiten relacionar el proveedor con la aplicación:
 
-![Transacciones relacionar proveedor<->aplicación](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/master/docs/menu_relacion_proveedor_appl.png)
+![Transacciones relacionar proveedor<->aplicación](https://github.com/irodrigob/ABAP_Notificaciones_Push/tree/main/docs/menu_relacion_proveedor_appl.png)
 
 En la primera:
 
-![Configuración aplicación](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/master/docs/conf_aplicacion.png)
+![Configuración aplicación](https://github.com/irodrigob/ABAP_Notificaciones_Push/tree/main/docs/conf_aplicacion.png)
 
 Se indica la aplicación.
 
