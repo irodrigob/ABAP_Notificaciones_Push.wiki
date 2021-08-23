@@ -8,7 +8,7 @@ El proveedor configurado, en la versión inicial del componente, es el mobile se
 
 Se ha creado el menú ámbito _ZCA_PUSH_ el cual tendremos las distintas opciones de configuración de la aplicación:
 
-![Menu ambito](https://github.com/irodrigob/ABAP_Notificaciones_Push/tree/main/docs/menu_ambito.png)
+![Menu ambito](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/main/docs/conf_aplicacion.png)
 
 ## Proveedor
 
