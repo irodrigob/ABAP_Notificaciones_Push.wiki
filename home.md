@@ -50,7 +50,7 @@ Es donde se relaciona el proveedor con la aplicación, además de configuración
 
 El diagrama de clases es el siguiente:
 
-![Diagrama de clases](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/main/docs/notificaciones push.png)
+![Diagrama de clases](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/main/docs/uml_notificaciones_push.png)
 
 La clases principales son:
 
