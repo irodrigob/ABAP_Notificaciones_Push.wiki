@@ -57,11 +57,11 @@ La clases principales son:
 * ZCL_PUSH_MAIN: Es la clase que se tiene que llamar para el envio de la notificación push. Sus métodos principales son:
     *  SEND_PUSH encargado de realizar la notificación push. Los parámetros son:
        * IT_USERS: Usuarios a los que se le envia la notificación.
-   * IT_NOTIFICATION: Notificaciones que se le quiere enviar. Los campos principales son:
-    * MESSAGE: Mensaje 
-    * BADGE: Valor numerico que le aparece en el icono de aplicación. Que puede ser el numero de documentos pendientes de aprobar, o lo que sea.
-    * SOUND: Sonido que mostrará. Esto depende mucho del tipo de dispositivo y el proveedor que se use. En mobile services hay que poner el valor _DEFAULT_ para que reproduzca el sonido que tenga por defecto el usuario en su dispositivo móvil.
- * REGISTER y GET_REGISTER_DATA: Son métodos que se comenzaron a implementar ya que inicialmente se iba a utilizar pushwoosh. Son métodos que están implementados y funcionan pero no se llaman desde ningún sitio.
+       * IT_NOTIFICATION: Notificaciones que se le quiere enviar. Los campos principales son:
+           * MESSAGE: Mensaje 
+           * BADGE: Valor numerico que le aparece en el icono de aplicación. Que puede ser el numero de documentos pendientes de aprobar, o lo que sea.
+           * SOUND: Sonido que mostrará. Esto depende mucho del tipo de dispositivo y el proveedor que se use. En mobile services hay que poner el valor _DEFAULT_ para que reproduzca el sonido que tenga por defecto el usuario en su dispositivo móvil.
+    * REGISTER y GET_REGISTER_DATA: Son métodos que se comenzaron a implementar ya que inicialmente se iba a utilizar pushwoosh. Son métodos que están implementados y funcionan pero no se llaman desde ningún sitio.
 
 # Funcionamiento
 
