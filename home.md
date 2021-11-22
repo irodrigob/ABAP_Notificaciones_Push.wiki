@@ -4,6 +4,10 @@ El objetivo de este componente es simplificar el envio de notificaciones push de
 
 El proveedor configurado, en la versión inicial del componente, es el mobile services del Cloud de SAP. Aunque esta implementado parcialmente el proveedor pushwoosh (modelo de datos y algún método de clases). 
 
+# Prerequisitos
+
+En caso de usar el proveedor de push del mobile services del cloud de SAP hay que tener instalado el [paquete](https://github.com/irodrigob/ABAP_Encrypt) para poder cifrar/descifrar el password del usuario de conexión.
+
 # Configuración
 
 Se ha creado el menú ámbito _ZCA_PUSH_ el cual tendremos las distintas opciones de configuración de la aplicación:
@@ -24,9 +28,13 @@ En la segunda:
 
 ![Configuración proveedor](https://github.com/irodrigob/ABAP_Notificaciones_Push/blob/main/docs/conf_providers_conf.png)
 
-Se configura aspectos técnicos de la conexión.
+Se configura aspectos técnicos de la conexión. Los campos son:
 
-Los campos _Param key_ y _Param value_ se pueden usar para el proveedor Pushwoosh.
+* Provider -> Nombre del proveedor del servicio.
+* Param key y p -> Se puede usar para el proveedor _Pushwoosh_ para indicar los datos de conexión.
+* Service path -> URL del servicio para poder hacer el envio del push. Este campo se usa para el SAP Mobile service y el nombre del servicio depende de la aplicación, ya que en SAP no hay una URL general sino que se hace a través de la aplicación. Por ello habrá que tener un proveedor por cada tipo de aplicación.
+* Connection user -> Usuario de conexión para la url indicada en _Service path_.
+* Connection password -> Pass de conexión para la URL indicada en _Service path_. El password que se informa debe estar cifrado mediante la transacción _ZCA_R_ENCRYP_STRING_ que se puede encontrar en el siguiente [paquete](https://github.com/irodrigob/ABAP_Encrypt)
 
 ## Relación entre aplicación y proveedor
 
